@@ -30,7 +30,7 @@
 ![GitHub contributors](https://img.shields.io/github/contributors/flava-ai/flowcode)
 ![GitHub forks](https://img.shields.io/github/forks/flava-ai/flowcode)
 [![GitHub Repo stars](https://img.shields.io/github/stars/flava-ai/flowcode)](https://github.com/flava-ai/flowcode)
-![GitHub Issues](https://img.shields.io/github/issues/flava-ai/flowcode)
+[![GitHub Issues](https://img.shields.io/github/issues/flava-ai/flowcode)](https://dude.com)
 <!--
 ![GitHub License](https://img.shields.io/github/license/flAva-ai/flava)
 [![Website](https://img.shields.io/website?url=https%3A%2F%2Ffl-ava.vercel.app&link=https%3A%2F%2Ffl-ava.vercel.app)(http://https://flave.vercela.pp)]
